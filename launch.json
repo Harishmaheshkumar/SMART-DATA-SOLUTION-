@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run TestSolution with Arguments",
+            "request": "launch",
+            "mainClass": "TestSolution",
+            "projectName": "${workspaceFolder}",
+            "args": [
+                "C:\Users\ASUS\OneDrive\Desktop\java task\1.csv",      // <-- Path to your first CSV file
+                "C:\Users\ASUS\OneDrive\Desktop\java task\2.csv",      // <-- Path to your second CSV file
+                "output.csv"  // <-- The name for your output file
+            ]
+        }
+    ]
+}
